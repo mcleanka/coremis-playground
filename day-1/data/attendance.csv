@@ -1,0 +1,7 @@
+project_name,worker_national_id,date,present
+Kalembo Road Repair,NID-001,2026-07-01,true
+Kalembo Road Repair,NID-002,2026-07-01,true
+Kalembo Road Repair,NID-003,2026-07-01,false
+Kalembo Road Repair,NID-001,2026-07-02,true
+Kalembo Road Repair,NID-002,2026-07-02,false
+Kalembo Road Repair,NID-003,2026-07-02,true

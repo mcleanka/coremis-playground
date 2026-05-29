@@ -1,0 +1,6 @@
+first_name,last_name,national_id,village,phone,is_disabled
+John,Banda,NID-001,Chimwala,+265999123456,false
+Mary,Phiri,NID-002,Chimwala,,false
+Chisomo,Mwale,NID-003,Mponda,+265888654321,true
+Grace,Kamanga,NID-004,Balaka,+265888111222,false
+James,Gondwe,NID-005,Liwonde,+265999555666,false

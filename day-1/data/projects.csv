@@ -1,0 +1,4 @@
+name,district,sector,start_date,end_date,daily_wage,target_workers,status
+Kalembo Road Repair,Balaka,Roads,2026-07-01,2026-09-30,3500.00,25,ACTIVE
+Nsamala Canal,Balaka,Agriculture,2026-07-15,2026-10-15,3500.00,30,DRAFT
+Liwonde Bridge,Machinga,Infrastructure,2026-08-01,2026-11-30,4000.00,40,DRAFT

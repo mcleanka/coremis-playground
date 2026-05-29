@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  setup-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Run setup script
+        run: |
+          chmod +x setup.sh
+          ./setup.sh
+
+      - name: Smoke-test — Day 1 plain-django shell
+        run: |
+          .venv/bin/python day-1/plain-django/manage.py check
+
+      - name: Smoke-test — Day 1 openimis-style shell
+        run: |
+          .venv/bin/python day-1/openimis-style/manage.py check
+
+      - name: Smoke-test — Day 2 exercise-a
+        run: |
+          .venv/bin/python day-2/exercise-a/manage.py check
+
+      - name: Smoke-test — Day 2 exercise-b
+        run: |
+          .venv/bin/python day-2/exercise-b/manage.py check
+
+      - name: Smoke-test — Day 2 exercise-c
+        run: |
+          .venv/bin/python day-2/exercise-c/manage.py check
